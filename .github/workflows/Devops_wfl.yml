@@ -1,0 +1,9 @@
+name : Devops_week_13
+on: 
+  workflow_dispatch:
+jobs: 
+  job01:
+    runs-on : ubunto-latest
+    steps:
+      - name: wecome step
+        run: echo "welcome to first wf"
